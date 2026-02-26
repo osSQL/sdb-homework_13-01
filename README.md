@@ -41,9 +41,9 @@
 
 1.MySQL 5.0.x - Single Row SubSelect Remote Denial of Service - Внутри Metasploitable, Mysql имеет версию "5.0.51.a-3ubuntu5". Ссылка на уязвимость: https://www.exploit-db.com/exploits/29724
 
-2.BIND 9.4.1 < 9.4.2 - Remote DNS Cache Poisoning (Metasploit) - Версия внутри Metasploitable "ISC BIND 9.4.2".
+2.BIND 9.4.1 < 9.4.2 - Remote DNS Cache Poisoning (Metasploit) - Версия внутри Metasploitable "ISC BIND 9.4.2" Ссылка: https://www.exploit-db.com/exploits/6122
 
-3.PostgreSQL 8.3.6 - Conversion Encoding Remote Denial of Service - Версия PostgreSQL "PostgreSQL DB 8.3.0 - 8.3.7"
+3.PostgreSQL 8.3.6 - Conversion Encoding Remote Denial of Service - Версия PostgreSQL "PostgreSQL DB 8.3.0 - 8.3.7" Ссылка: https://www.exploit-db.com/exploits/32849
 
   
 *Приведите ответ в свободной форме.*  
