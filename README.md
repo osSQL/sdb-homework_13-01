@@ -64,8 +64,11 @@
 
 Ответ:
 -sS - Сервер отвечает либо [RST, ACK], либо SYN
+
 -sA -  ACK или RST
+
 -sX - [RST, ACK] или [FIN, PSH, URG]
+
 -sU - Port unreachable и открытые порта
 
 *Приведите ответ в свободной форме.*
